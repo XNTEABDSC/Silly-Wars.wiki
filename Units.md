@@ -152,6 +152,8 @@ THE MOST SIMPLE WAY TO BRING THE PEACE TO THE WORLD. Zenith BUT NUKE (can be int
 
 Can use D to throw a single nuke.
 
+Don't beleive tooltip, it can only held 100 nuke.
+
 # TODO
 
 ## Raider Strider
