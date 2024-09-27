@@ -60,6 +60,8 @@ Throw a real blackhole to throw everything in to sky
 
 # Big Silly 
 
+Medium, 3000~10k
+
 ## Big Silly Con
 
 To Build Big Silly Things
@@ -113,6 +115,8 @@ Can throw units for a very long range
 Merlin but throws Puppies
 
 # Very Big Silly
+
+Expensive and OP, > 10k
 
 ## Bery Big Silly Con
 
