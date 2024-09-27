@@ -118,7 +118,7 @@ Merlin but throws Puppies
 
 Expensive and OP, > 10k
 
-## Bery Big Silly Con
+## Very Big Silly Con
 
 To Build Very Big Silly Things
 
