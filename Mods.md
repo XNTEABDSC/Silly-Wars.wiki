@@ -1,4 +1,4 @@
-Silly Wars allows to load multiple mods together and makes game more silly.
+Silly Wars allows to load multiple mods together to makes game more silly.
 
 To do this, put mods list in modoptions / silly / mods.
 
