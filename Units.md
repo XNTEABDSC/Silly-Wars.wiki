@@ -160,3 +160,4 @@ Don't beleive tooltip, it can only held 100 nuke.
 
 ## op locust with good burst salvo
 
+
