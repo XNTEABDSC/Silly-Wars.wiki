@@ -20,7 +20,9 @@ For mods which only uses Zero-K options, they can be simply downloaded from http
 * drunk
 * close_ranged
 * random_gun
+
 follow are not tested
+
 * home_base
 * protect_the_singu
 
