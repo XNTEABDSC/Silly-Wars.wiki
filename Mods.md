@@ -6,7 +6,7 @@ e.g. greed_silly() random_units_unlimited() scale{scale=0.25}
 
 All mods are needed to be in Silly Wars.
 
-Note that option mods are done by loadstring and mods are setted as functions, and you can put parameters in it.
+Note that option mods are done by loadstring and mods are setted as functions, and you can put parameters in it by table.
 
 WARNING: The combination of mods are not promised to be safe, anything may happen (won't do harms to your computer :)
 
