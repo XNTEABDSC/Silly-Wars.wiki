@@ -2,7 +2,7 @@ Silly Wars allows to load multiple mods together to makes game more silly.
 
 To do this, put mods list in lobby -> Options -> Silly -> mods.
 
-e.g. silly_build() greed() greed_silly_tech() scale{scale=0.25}
+e.g. greed_silly() random_units_unlimited() scale{scale=0.25}
 
 All mods are needed to be in Silly Wars.
 
