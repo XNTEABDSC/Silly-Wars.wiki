@@ -1,10 +1,12 @@
 Silly Wars allows to load multiple mods together to makes game more silly.
 
-To do this, put mods list in modoptions / silly / mods.
+To do this, put mods list in lobby -> Options -> Silly -> mods.
 
-e.g. silly_build + greed + greed_silly_tech
+e.g. silly_build() greed() greed_silly_tech() scale{scale=0.25}
 
 All mods are needed to be in Silly Wars.
+
+Note that option mods are done by loadstring and mods are setted as functions, and you can put parameters in it.
 
 WARNING: The combination of mods are not promised to be safe, anything may happen (won't do harms to your computer :)
 
@@ -64,17 +66,19 @@ Optional tweak codes to be done on game.
 * random_units_unlimited:
 
     Uses Normal Random to change almost all possible values of all units. Notice that the range of change are infintity so everything may happen (e.g.10000 hp 200 speed 1000 range 1000 dps flea)
+    parameter variance : how crazy the value deffers, default 2
+    parameter bias : extra multiple on all values, default 1
+    values are multipled by bias*variance^normalrandom
 
 * random_units_limited:
 
     Uses random values from 0.25 to 4 to change values of all units.
 
-* smaller:
+* scale:
 
-    Makes everything x 0.25 size. 
+    Makes everything x scale size. 
+    parameter scale : default 0.25
 
 # MAY TODO
 
 read mods form local folder.
-
-allows arguments in mods
