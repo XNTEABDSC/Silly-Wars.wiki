@@ -137,13 +137,13 @@ Cyclops but impulse damage, can pull enemy
 
 Throw a real blackhole to throw everything in to sky
 
-# Big Silly 
+# Very Silly 
 
 Medium, 3000~10k
 
-## Big Silly Con
+## Very Silly Con
 
-To Build Big Silly Things
+To Build Very Silly Things
 
 ## Greater Aspis
 
@@ -185,7 +185,7 @@ Can place djinn(with cloak) like placing lamp
 
 Cyclops with nuclear(as eos) cannon, needs stockpile
 
-## Unit Thrower
+## Lobster Pro
 
 Can throw units for a very long range
 
@@ -193,13 +193,13 @@ Can throw units for a very long range
 
 Merlin but throws Puppies
 
-# Very Big Silly
+# Very Very Silly
 
 Expensive and OP, > 10k
 
-## Very Big Silly Con
+## Very Very Silly Con
 
-To Build Very Big Silly Things
+To Build Very Very Silly Things
 
 ## The Flying Fortress
 
