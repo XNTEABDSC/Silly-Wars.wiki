@@ -114,7 +114,7 @@ To let ground things to suffer pain of airs'. Nimbus but Thresher.
   * Projectile Speed: 2000 (elmo/s)
   * DPS: 264
 
-## Galives' Phonex
+## Glaives' Phonex
 
 Phonex but drops glaives. 
 
