@@ -227,11 +227,9 @@ Helps you to own the whole world. Starlight but capture ray.
 
 ## THE PEACE
 
-THE MOST SIMPLE WAY TO BRING THE PEACE TO THE WORLD. Zenith BUT NUKE (can be intercepted by Antinuke.) (5s per)
+A simple way to bring peace to the world. Zenith BUT NUKE (can be intercepted by Antinuke.) (5s per)
 
 Can use D to throw a single nuke.
-
-Don't beleive tooltip, it can only held 100 nuke.
 
 # TODO
 
