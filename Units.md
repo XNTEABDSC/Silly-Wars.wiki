@@ -54,6 +54,18 @@ Outlaw but pulser can flat land
 * Metal Cost: +20 = 270
 * Weapon Disruptor Pulser : Can Flat Land
 
+## OP Swift
+
+Fighter, can vs ground
+* Metal Cost: 300
+* Hp: 750
+* speed: 250
+* Weapons:
+  * Mini Laser Blaster: 
+    * damage: 12
+    * salvo of 15 bullet with total 15s reload
+  * Guided Missiles: Can attack ground
+
 ## Ranged Recluse
 
 Adv. targeting system to make recluse can target 1.2k far place
@@ -77,7 +89,7 @@ Slow but tanky to keep it safe.
 * Size Scale: 1.5
 * Sight Distance: 300
 
-Notice you needs to deal target.hp + 1000 to capture it. e.g. 1025 cap dmg to capture a flea.
+Notice you needs to deal target.hp + 1000 to capture it. e.g. 1040 cap dmg to capture a flea.
 
 ## EMP Bird
 
@@ -175,7 +187,7 @@ AA Strider with powerful slow beam burst, can hunts done 2 likho in once, and 5x
 
 ## Frontline Base
 
-Provides hp, longrange bp and resurrect, radar and los, radar jam and cloak, drones, shield, pylon, and disruptor pulse
+Provides hp, bp, radar, los, radar jam, cloak, drones, shield, pylon, and disruptor pulse
 
 ## OP Djinn
 
@@ -183,7 +195,7 @@ Can place djinn(with cloak) like placing lamp
 
 ## Nuclear Cyclops
 
-Cyclops with nuclear(as eos) cannon, needs stockpile
+Cyclops with cannon of nuclear warhead, needs stockpile
 
 ## Lobster Pro
 
@@ -213,6 +225,10 @@ Throws Singularity Bomb like Singularity Reactor. Needs 4000 stockpile and 90s r
 
 Merlin but Long-Range Plasma Battery
 
+## Nebulas' Nebula
+
+Carries 8 Nebula
+
 ## Pro Disco Rave Party
 
 Have party with enemies by Stardusts, Faradays, Stingers, Razors, Gausses and Welders.
@@ -227,7 +243,7 @@ Helps you to own the whole world. Starlight but capture ray.
 
 ## THE PEACE
 
-A simple way to bring peace to the world. Zenith BUT NUKE (can be intercepted by Antinuke.) (5s per)
+A simple way to bring peace to the world. Zenith BUT NUKE (can be intercepted by Antinuke.) (5s per nuke)
 
 Can use D to throw a single nuke.
 
@@ -237,4 +253,4 @@ Can use D to throw a single nuke.
 
 ## op locust with good burst salvo
 
-
+## silly fac
