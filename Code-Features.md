@@ -13,7 +13,6 @@ utils
 ## `udcp.def_scale`
 
 change unit's module size, select and collide size, footprint, and movementClass. need ud values about unit size to be vanilla and will be changed automatically.  
-see to_make_op_things line 657
 
 ## tactical ai defs (LuaRules\Configs\tactical_ai_defs.lua)
 
@@ -107,4 +106,4 @@ copy oneclick weapon def fron anouther unit
 
 gamedata/movedefs.lua will try generate all missing movedef.
 
-see to_make_op_things line 785 for how movedef to be generate
+see to_make_op_things for how movedef to be generate
